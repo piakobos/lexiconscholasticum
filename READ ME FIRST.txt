@@ -11,6 +11,12 @@ Lexicon Scholasticum folder. Allow about 9.6 GB for extraction and another
 fresh setup. About 16 GB free is a practical starting point if you keep
 the ZIP, extracted app and working dictionaries on the same drive.
 
+If Windows reports Python.Runtime.Loader.Initialize or a downloaded .NET
+DLL, verify that the ZIP came from the official release and matches
+SHA256SUMS.txt. Right-click that ZIP, choose Properties, tick Unblock if
+shown, and click Apply. Extract it again to a new folder under your
+Windows user account and open Start Lexicon.cmd in that folder.
+
 RELEASE HISTORY
 The counts below refer to the releases listed by date.
 
