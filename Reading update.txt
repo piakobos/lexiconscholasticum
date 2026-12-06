@@ -1,3 +1,15 @@
+FRENCH AND SPANISH DICTIONARY UPDATE — 27 NOVEMBER 2026
+
+Added Wiktionary · Expanded French (103,279 entries) and Wiktionary · Expanded Spanish (124,503 entries), containing 40,893 usage examples, including 23,445 supplied English translations. These are lexical entry records, not a count of newly introduced distinct words. All original dictionaries remain available.
+
+In Bibliotheca Romana, choose French or Spanish and search normally. The expanded entry appears first for a matching headword. Meanings come before word history; examples stay with their meaning. Expand Word forms, Expressions & derived words, related vocabulary or Word history as needed. Click a related word to search it. Choose English meanings / definitions under Search by for a reverse meaning search.
+
+FrenchDictionary.com and SpanishDictionary.com are available directly beside entries and first in their language's online companions. Their material opens online in your browser. The expanded Wiktionary dictionaries, examples and available word forms are included offline in every delivery package. Your current verb charts, reading lookups, themes and saved personal data remain available.
+
+Restart the app to load the dictionary update. The first restart prepares the updated local dictionary copy; allow it to finish. Sources and exact coverage are in editions/romantica/licenses/Learner dictionaries sources.txt and learner-dictionaries-report.json.
+
+PREVIOUS UPDATES
+
 Latin Summa Theologiae — Supplementum (12 November 2026)
 The consolidated Latin Summa now continues after Part III with all 99 questions of the Supplementum and both appendices. The reader preserves the book ID and existing page positions. Existing copies receive the new sections when Lexicon starts.
 

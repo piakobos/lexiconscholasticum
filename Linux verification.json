@@ -1,24 +1,20 @@
 {
   "platform": "Linux x86-64",
-  "date": "2026-11-12",
+  "date": "2026-12-06",
   "archive": "Lexicon Scholasticum Linux x86_64.zip",
-  "sha256": "dfc5e5b4b120fff2231d10f057ce72ec0a1a09770fcac819d3fda5608ec60f05",
-  "bytes": 1953712440,
-  "added_or_replaced": 3,
-  "retained_raw_records": 11041,
-  "runtime_and_undeclared_members_unchanged": true,
+  "sha256": "5dcd436785d6f533a05c9a67ac585e72c084c712e783c3de2d01fcde1c6d2f55",
+  "bytes": 2059466046,
+  "shared_files": 6864,
+  "reading_entries": 1509,
   "verified": [
     "maintained platform validator",
-    "ZIP CRC",
+    "full ZIP CRC",
     "replacement SHA-256",
-    "retained local-record SHA-256 and permissions",
-    "replacement DEFLATE level 9"
+    "untouched compressed record SHA-256",
+    "preserved executable permissions",
+    "new assets DEFLATE level 9"
   ],
-  "shared_files": 6858,
-  "reading_entries": 1509,
-  "aquinas_works": 200,
   "linux_launch_tested": false,
   "requirements": "glibc >= 2.34; graphical X11/XWayland desktop; system libraries from setup-system.sh",
-  "original_sha256": "3918222d846de58420ca14084cf889414a44b9ac8a356791303c342431819c96",
-  "retained_records_byte_identical": true
+  "latin_grammar_release": "2026.12.06.latin-conjugations"
 }

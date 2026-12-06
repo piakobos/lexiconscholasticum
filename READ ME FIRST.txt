@@ -1,3 +1,5 @@
+NEW — 27 November 2026: expanded French and Spanish offline dictionaries, usage examples, word forms and direct FrenchDictionary / SpanishDictionary links. Restart the app to prepare the updated local dictionary.
+
 LEXICON SCHOLASTICUM - CURRENT DELIVERY
 
 The current library has 1,509 reading entries: 799 in Lexicon Scholasticum

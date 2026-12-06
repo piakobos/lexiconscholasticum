@@ -1,3 +1,15 @@
+FRENCH / SPANISH DICTIONARY RELEASE — 27 NOVEMBER 2026
+
+Added 103,279 French and 124,503 Spanish lexical entries from attributed Wiktionary/Kaikki snapshots. All original 2,115,690 entries were compared field by field, including IDs and source identities, and remain unchanged. Database integrity and full-text index integrity checks passed. Existing private files were not modified.
+
+Renderer checks passed for escaped source text, sense/example separation in reading lookups, inflected-record handling and absent examples. Browser checks passed for both expanded dictionaries, translated examples, word forms, collapsed word history, expression links, English definition search, reading lookups, German regression, dark/mobile layouts and no page errors. Local lookups made no external network requests. Light/dark and mobile screenshots were visually reviewed. Extraction-template labels are excluded from the word-form tables.
+
+All three delivery ZIPs were rebuilt at DEFLATE level 9 and passed their archive and payload checks. Windows/Mac verify the exact new dictionary hash and interface/source-credit files; Linux reuses and checks the same verified edition payload. The complete reading-library audit passed before packaging. Runtime code and the Windows executable are unchanged. Mac/Linux launch testing was unavailable; their established runtime packaging was retained and structurally verified.
+
+SHA256SUMS.txt records the completed Windows, Mac and Linux packages. FrenchDictionary.com and SpanishDictionary.com are explicitly online links; the new portable offline data is Wiktionary-derived.
+
+PREVIOUS RELEASE VERIFICATION
+
 LINUX VERIFICATION — 27 OCTOBER 2026
 
 Archive: Lexicon Scholasticum Linux x86_64.zip
@@ -265,3 +277,10 @@ All three ZIPs passed platform archive checks. The Windows launcher and Mac/Linu
 ede717cdedce375fd6af4fa6eb5a2992183b2d6ff45fa3447e50471dc9d38a91  Lexicon Scholasticum Windows.zip
 bba1f347f98e7c59f9074b68f053d1fd92ef266aa7e6476a7b5828f34536f29f  Lexicon Scholasticum Mac.zip
 67de95d3a1a790bb3e9ee5d0850c362c0a140a11539d96f02c908d772f9bce22  Lexicon Scholasticum Linux x86_64.zip
+
+
+Latin conjugation reference update — 2026-12-06
+Only Scholastic Latin grammar assets changed. All three existing delivery archives passed current maintained validators and full ZIP CRC checks. Untouched compressed records and executable permissions were retained. Mac and Linux launch testing was not performed on Windows.
+Lexicon Scholasticum Windows.zip: fa40d21e16d1ba1a3664b0d4ca76aff91c93138e565cfdca28d44ed0f0f6df3b
+Lexicon Scholasticum Mac.zip: 90e6c305a91dff89f28790e61badef66ddf57070a19a5c0d1570d835d58bdcf7
+Lexicon Scholasticum Linux x86_64.zip: 5dcd436785d6f533a05c9a67ac585e72c084c712e783c3de2d01fcde1c6d2f55
